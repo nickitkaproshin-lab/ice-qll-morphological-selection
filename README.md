@@ -11,10 +11,9 @@ Each script is self-contained and directly reproduces the corresponding publicat
 | Script | Output Figure | Physical-Chemical Content |
 | :--- | :--- | :--- |
 | `make_fig1.py` | `Fig1_QLL.png` | Facet-dependent equilibrium QLL thickness $h_{\mathrm{eq}}(T)$ on basal $\{0001\}$ and prismatic $\{10\bar{1}0\}$ planes and parameter-free kinetic habit inversions ($T \approx -9.1^\circ\mathrm{C}$ and $-14.0^\circ\mathrm{C}$). |
-| `make_fig2.py` | `Fig2_Spectrum.png` | Exact $4 \times 4$ Jacobian linear growth rate spectra ($\lambda_* \approx 77,\ 228,\ 48\ \mu\mathrm{m}$) and analytical vs. simulated dendrite tip velocity scaling $V_{\mathrm{tip}}(u_\infty)$. |
-| `make_fig3.py` | `Fig3_3D_Nakaya.png` | Direct 3D hexagonal-prism lattice simulations ($56 \times 56 \times 36$ nodes) verifying the columnar ($T = -5.5^\circ\mathrm{C}$) to stellar-plate ($T = -15.0^\circ\mathrm{C}$) morphological inversion. |
-| `make_fig4.py` | `Fig4_Dendrite_HQ.png` | High-resolution ($180 \times 180$ nodes) 3D surface relief of a fernlike dendrite ($T = -15^\circ\mathrm{C}, u_\infty = 0.25$) resolving curvature-induced QLL thinning ($0.19\text{--}0.26\ \mathrm{nm}$). |
-| `make_fig5.py` | `Fig5_PhaseDiagram.png` | Complete theoretical Nakaya phase diagram from Routh–Hurwitz invariants ($a_4 = 0$, $\Delta_3 = 0$) and 2D hexagonal graph simulations across four representative regimes `(a)–(d)`. |
+| `make_fig2.py` | `Fig2_3D_Nakaya.png` | Direct 3D hexagonal-prism lattice simulations ($56 \times 56 \times 36$ nodes) verifying the columnar ($T = -5.5^\circ\mathrm{C}$) to stellar-plate ($T = -15.0^\circ\mathrm{C}$) morphological inversion. |
+| `make_fig3.py` | `Fig3_Dendrite_HQ.png` | High-resolution ($180 \times 180$ nodes) 3D surface relief of a fernlike dendrite ($T = -15^\circ\mathrm{C}, u_\infty = 0.25$) resolving curvature-induced QLL thinning ($0.19\text{--}0.26\ \mathrm{nm}$). |
+| `make_fig4.py` | `Fig4_PhaseDiagram.png` | Complete theoretical Nakaya phase diagram from Routh–Hurwitz invariants ($a_4 = 0$, $\Delta_3 = 0$) and 2D hexagonal graph simulations across four representative regimes `(a)–(d)`. |
 
 ## Requirements & Quick Start
 
@@ -31,7 +30,6 @@ python make_fig1.py
 python make_fig2.py
 python make_fig3.py
 python make_fig4.py
-python make_fig5.py
 ```
 
 Each script saves a high-resolution (300 DPI) PNG figure in the working directory.
